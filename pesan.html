@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Keranjang dan formulir pemesanan koperasi sekolah.">
+  <title>Pesanan | Koperasi Sekolah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="atas">
+    <div class="wadah bar">
+      <a class="merek" href="index.html">
+        <span class="logo" aria-hidden="true">K</span>
+        <span><strong>Koperasi Sekolah</strong><small data-sekolah></small></span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a href="index.html">Katalog</a>
+        <a href="pesan.html" class="aktif" aria-current="page">Pesanan <span id="lencana" class="lencana" hidden>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wadah">
+    <h1 class="judul-pesanan">Keranjang dan Formulir Pemesanan</h1>
+    <div id="hasil"></div>
+    <div class="dua" id="area">
+      <section class="panel" aria-labelledby="jk">
+        <h2 id="jk">Keranjang</h2>
+        <div id="daftar"></div>
+        <div class="total"><span>Total</span><span id="total">Rp0</span></div>
+      </section>
+
+      <section class="panel" aria-labelledby="jf">
+        <h2 id="jf">Data pemesan</h2>
+        <p class="catatan">Gunakan nama panggilan atau data simulasi. Jangan isi nomor telepon, alamat, atau data pribadi lain.</p>
+        <form id="form" novalidate>
+          <div class="medan">
+            <label for="nama">Nama panggilan</label>
+            <input id="nama" name="nama" autocomplete="off" maxlength="30">
+            <div class="galat" id="e-nama" aria-live="polite"></div>
+          </div>
+          <div class="medan">
+            <label for="kelas">Kelas</label>
+            <input id="kelas" name="kelas" placeholder="Contoh: X-2" maxlength="8" autocomplete="off">
+            <div class="bantu">Format: tingkat dan kelas, misalnya XI-3</div>
+            <div class="galat" id="e-kelas" aria-live="polite"></div>
+          </div>
+          <div class="medan">
+            <label for="ambil">Waktu pengambilan</label>
+            <select id="ambil" name="ambil">
+              <option value="">Pilih waktu</option>
+              <option value="Istirahat pertama">Istirahat pertama</option>
+              <option value="Istirahat kedua">Istirahat kedua</option>
+              <option value="Pulang sekolah">Pulang sekolah</option>
+            </select>
+            <div class="galat" id="e-ambil" aria-live="polite"></div>
+          </div>
+          <div class="medan">
+            <label for="catatan">Catatan (opsional)</label>
+            <textarea id="catatan" name="catatan" rows="2" maxlength="80"></textarea>
+          </div>
+          <button class="btn gelap" type="submit" style="width:100%">Kirim pesanan</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wadah">Prototipe tugas mandiri E-Business System. Data produk dan harga adalah simulasi. Jangan memasukkan data pribadi.</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="common.js"></script>
+  <script src="pesan.js"></script>
+</body>
+</html>

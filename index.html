@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Katalog perlengkapan sekolah dari koperasi sekolah.">
+  <title>Katalog | Koperasi Sekolah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="atas">
+    <div class="wadah bar">
+      <a class="merek" href="index.html">
+        <span class="logo" aria-hidden="true">K</span>
+        <span><strong>Koperasi Sekolah</strong><small data-sekolah></small></span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a href="index.html" class="aktif" aria-current="page">Katalog</a>
+        <a href="pesan.html">Pesanan <span id="lencana" class="lencana" hidden>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wadah">
+        <h1>Pesan perlengkapan sekolah, ambil saat istirahat.</h1>
+        <p>Cari buku, alat tulis, dan atribut yang tersedia di koperasi tanpa antre panjang.</p>
+        <div class="cari" role="search">
+          <label for="cari" class="sr-only">Cari produk</label>
+          <input id="cari" type="search" placeholder="Cari produk, misalnya pulpen" autocomplete="off">
+        </div>
+      </div>
+    </section>
+
+    <div class="wadah">
+      <div class="alat">
+        <div class="chip" id="kategori" role="group" aria-label="Filter kategori"></div>
+        <div>
+          <label for="urut" class="label-inline">Urutkan</label>
+          <select id="urut" class="urut">
+            <option value="nama">Nama A-Z</option>
+            <option value="murah">Harga terendah</option>
+            <option value="mahal">Harga tertinggi</option>
+          </select>
+        </div>
+      </div>
+      <p class="bantu" id="hitung" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wadah">Prototipe tugas mandiri E-Business System. Data produk dan harga adalah simulasi. Jangan memasukkan data pribadi.</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="common.js"></script>
+  <script src="katalog.js"></script>
+</body>
+</html>
